@@ -10,15 +10,15 @@
 ### フレームワークライブラリ
 
 - 業務：Tomcat, SpringBoot, React.js, MaterialUI
-- 個人開発: Expo(React Native), Hono
+- 個人開発: Expo(React Native), Hono, Flutter
 
 ### ツール・プラットホーム
 
-- 業務：JavaVM, Docker, Kubernetes, AWS, Github Copilot
+- 業務：JavaVM, Docker, Kubernetes, AWS, Github Copilot, Codex, Claude Code
 
 ## 最近興味があること
 
-- AIを活用したソフトウェア開発
+- ソフトウェアファクトリーを活用したプロダクト開発
 
 ## 個人開発
 
